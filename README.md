@@ -1,33 +1,49 @@
-# 🐉 Dragon vs. Potatoes 🥔
+# 🐉 Revenge of the Potatoes 🥔
 
 A small platform game made by a family team, with help from Claude.
-Climb the castle, find the keys, beat the Giant Mash Potato and win the crown!
+The potatoes stole the crown and its three gems. Climb through four levels and win them back!
 
 **Play:** download `index.html` and double-click it. Nothing to install.
+
+| Level | Boss |
+|---|---|
+| 1. The Old Castle | Giant Mash Potato |
+| 2. The Royal Kitchen | Big Crouton |
+| 3. The Salt Cave | Sharp Crisp |
+| 4. The Golden Palace | Pommes Soufflées |
+
+- **My dragon:** choose the name, colors, wings, horns, hat, pattern, eyes and fire.
+- **3 lives**, and three difficulties: Easy, Normal and Hard.
+- English and Slovak.
 
 | Key | Action |
 |---|---|
 | ← → | Walk |
 | Space | Jump, again in the air to flap, hold to glide |
 | X | Fire breath |
-| P / M | Pause / music |
-| L | Language: English / Slovak |
+| P / M / L | Pause / music / language |
 
 **Change it:** open `index.html` in a text editor and look for `CHANGE ME!`.
-All the words are in `WORDS`, just below; copy a block there to add a language.
+Settings, difficulty and dragon options come first, then all the words (`WORDS`). The levels are in `LEVELS`.
 
 ---
 
-# 🐉 Dráčik proti zemiakom 🥔
+# 🐉 Pomsta zemiakov 🥔
 
-Vyjdi na vrch hradu, nájdi kľúče, poraz Obrovskú zemiakovú kašu a získaj korunu!
+Zemiaky ukradli korunu a jej tri drahokamy. Prejdi štyri úrovne a získaj ich späť!
 
 **Ako hrať:** stiahni `index.html` a dvakrát naň klikni. Netreba nič inštalovať.
+
+| Úroveň | Boss |
+|---|---|
+| 1. Starý hrad | Obrovská zemiaková kaša |
+| 2. Kráľovská kuchyňa | Veľký krutón |
+| 3. Soľná jaskyňa | Ostrý čips |
+| 4. Zlatý palác | Pommes soufflées |
 
 | Kláves | Čo robí |
 |---|---|
 | ← → | Chôdza |
 | Medzerník | Skok, znova vo vzduchu mávnutie krídlami, podržaním plachtenie |
 | X | Oheň |
-| P / M | Pauza / hudba |
-| L | Jazyk: angličtina / slovenčina |
+| P / M / L | Pauza / hudba / jazyk |
